@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# Virtualenv
+venv/
+.env
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+
+# Byte-compiled
+*.egg-info/
+dist/
+build/
+
+# Database
+*.sqlite3
